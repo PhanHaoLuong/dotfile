@@ -1,0 +1,13 @@
+[2m2025-09-15T04:54:33.143271Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_rules[5].commands: unrecognized subcommand
+ at line 212 column 15
+[2m2025-09-15T04:54:41.298651Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_rules[5].commands: unrecognized subcommand
+ at line 212 column 15
+[2m2025-09-15T04:54:58.743333Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_rules[5].commands: unrecognized subcommand
+ at line 212 column 15
+[2m2025-09-15T04:56:38.038067Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Workspace with name '7' doesn't exist or is already active.
+[2m2025-09-15T04:56:42.922832Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Workspace with name '7' doesn't exist or is already active.
+[2m2025-09-15T05:03:21.730947Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Workspace with name '7' doesn't exist or is already active.
+[2m2025-09-16T09:40:34.464839Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-09-16T09:48:46.349107Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected key at line 190 column 7, while parsing a block mapping at line 188 column 5
+[2m2025-09-16T09:48:59.629791Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected key at line 190 column 7, while parsing a block mapping at line 188 column 5
+[2m2025-09-16T09:49:36.068053Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected key at line 190 column 7, while parsing a block mapping at line 188 column 5
